@@ -54,6 +54,15 @@ $$
   - So $r(t)$ is the instantaneous rate, $\bar r(T)$ then is the yield curve (which can be interpreted as the average rate for a deposit to time $t$)
 
 
+### Inflation
+- **Inflation** is the rate of change in 1 year of the Consumer Price Index (CPI), a basket of goods priced to see changes in consumer prices over time; a desired inflation rate is usually around 2%
+  - $i_t = \frac{CPI_t - CPI_{t-1}}{CPI_{t-1}}$
+- The **real rate** is the rate of growth of an interest-accruing instrument accounting for inflation
+  - $1 + r_\text{real} = \frac{1+r}{1+i} \implies r_\text{real} = \frac{r-i}{1+i}$ 
+  - Sometimes approximated as $r_\text{real} \approx r-i$
+
+
+
 ## My example
 
 A situation you made up (your own numbers, not the ones in the lecture
