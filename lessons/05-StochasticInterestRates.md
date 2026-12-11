@@ -5,7 +5,7 @@
 ## Summary
 
 ### Stochastic Interest Rates
-- Stochastic interest rates operate under the assumption that interest rates change randomly over time
+- **Stochastic** interest rates operate under the assumption that interest rates change randomly over time
 - We denote the random variable $R(t, t + \Delta T)$ to be the interest rate valid at time $t$ for a deposit of length $\Delta T$
 - We might model this as a normal R.V. $R(t, t + \Delta T) \sim N(\mu, \sigma^2)$ which can let us calculate probabilities e.g. that we have more than X amount of cash at the end of the deposit
   - Alternative notation: $\mu + \sigma Z$ where $Z \sim N(0,1)$
@@ -13,7 +13,7 @@
 
 ### The Log-Normal Distribution
 - Motivation: If we assume continuously compounded interest rates, then a deposit grows by $e^{R(t, t + \Delta T) \cdot \Delta T}$; is there a distribution that captures $e$ raised to a normal R.V.?
-- Yes, this is the log normal distribution: if $X \sim N(\mu, \sigma^2)$ then $Y = e^X \sim \text{LogNormal}(\mu, \sigma^2)$
+- Yes, this is the **log-normal distribution**: if $X \sim N(\mu, \sigma^2)$ then $Y = e^X \sim \text{LogNormal}(\mu, \sigma^2)$
 - Properties
   - $\mathbb E[e^X] = e^{\mu + \frac {\sigma^2} 2}$
   - $\text{Var}(e^X) = e^{2\mu + \sigma^2}(e^{\sigma^2} - 1)$

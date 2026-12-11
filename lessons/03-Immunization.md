@@ -26,7 +26,6 @@
 - Reddington immunized $\implies NPV''_+ (r_0) = NPV''_-(r_0)$
 
 
-
 ### Duration
 - Let us consider a sequence of assets and a sequence of liabilities with continuously compounded rates
   - Assets: $C_1^+, \dots, C_{n_+}^+ > 0$ at times $t_1^+,\dots,t_{n_+}^+$
