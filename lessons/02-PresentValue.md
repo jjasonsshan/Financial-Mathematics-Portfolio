@@ -31,7 +31,7 @@
   - First, consider that interest rates largely only make sense in the interval $[-1, \infty)$
   - $\lim_{r \to -1^+} f(r) = \infty$
   - $\lim_{r \to \infty} f(r) = C_0 < 0$
-  - Therefore by the Intermediate Value Theorem, there must $\exist c\ s.t.\ f(c) = 0 \text{ for some } c \in (-1, \infty)$, i.e. there must be at least one root $c$ of $f$
+  - Therefore by the Intermediate Value Theorem, there must $\exists c\ s.t.\ f(c) = 0 \text{ for some } c \in (-1, \infty)$, i.e. there must be at least one root $c$ of $f$
   - Consider $f'(r) =  -t_1 C_1 \frac 1 {(1+r)^{t_1 + 1}} + \cdots + (-t_n) C_n \frac 1 {(1+r)^{t_n + 1}}$
     - Because every $C_i > 0$ then every term in $f'(r)$ is negative $\implies f'(r) < 0$
   - This tells us $f'(r)$ is strictly decreasing on its domain: this means that there cannot be multiple roots of $f$

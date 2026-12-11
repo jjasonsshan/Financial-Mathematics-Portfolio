@@ -22,8 +22,8 @@
 ### Assets and Liabilities
 - Let us consider the conditions of Reddington immunity from an asset and liability standpoint
 - 0-order immunized $\implies NPV_+ (r_0) = NPV_- (r_0)$
-- 1-order immunized $\implies NPV'_+ (r_0) = NPV'_-(r_0)$
-- Reddington immunized $\implies NPV''_+ (r_0) = NPV''_-(r_0)$
+- 1-order immunized $\implies NPV_+' (r_0) = NPV_-'(r_0)$
+- Reddington immunized $\implies NPV_+'' (r_0) = NPV_-''(r_0)$
 
 
 ### Duration
@@ -32,13 +32,13 @@
   - Liabilities: $C_1^-, \dots, C_{n_-}^- > 0$ at times $t_1^-,\dots,t_{n_-}^-$
 - WOLOG consider just the assets:
   - $NPV_+(r) = \sum_{i=1}^{n_+} C_i^+ e^{-r \cdot t_i^+}$
-  - $NPV'_+(r) = -\sum_{i=1}^{n_+} t_i^+ C_i^+ e^{-r t_i^+}$
+  - $NPV_+'(r) = -\sum_{i=1}^{n_+} t_i^+ C_i^+ e^{-r t_i^+}$
 - What if we converted the latter sum to some weighted average, with each term being $t_i \times weight_i$?
   - $\implies -\sum_{i=1}^{n_+} t_i^+ \frac{C_i^+ e^{-r t_i^+}}{\sum_{j=1}^{n_+} C_j^+ e^{-rt_j^+}}$
   - Notice how this is $- \frac{NPV_+'(r)}{NPV_+(r)}$ which is called the **effective duration $\nu$**
   - The duration $\tau = \frac{\sum_{i=1}^n t_i C_i D(t_i)}{\sum_{i=1}^n C_i D(t_i)}$ and as we've seen, for continuously compounded rates, $\tau = \nu$
   - This represents the weighted average of times weighted by the PV of the cash flow at the time: it gives some weighted average time
-- So for 1-order immunization: if $NPV_+ = NPV_-$ then $NPV'_+ = NPV'_- \iff \tau_+ = \tau_-$
+- So for 1-order immunization: if $NPV_+ = NPV_-$ then $NPV_+' = NPV_-' \iff \tau_+ = \tau_-$
 
 
 ## My example
