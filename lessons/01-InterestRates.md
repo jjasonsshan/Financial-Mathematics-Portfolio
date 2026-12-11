@@ -44,14 +44,14 @@ $$
 P_t = \lim_{n \to \infty} P_0(1 + \frac{t}{n} \cdot r)^n = P_0 e^{rt}
 $$
 
-- Note that the above formula is equivalent to the formula from the [Introduction](#Introduction) except we defiend $n$ to be the number of times compounded across the whole time period, not just in one year, so $n_{\text{new}} = n_{\text{old}} \cdot t$
+- Note that the above formula is equivalent to the formula from the [Introduction](#Introduction) except we defined $n$ to be the number of times compounded across the whole time period, not just in one year, so $n_{\text{new}} = n_{\text{old}} \cdot t$
 - The above uses a single $r$ interest rate, but as we discussed, the yield curve has many different interest rates $r(t)$; as we compound across time, the rate will change
   - Let us assume we compound across small time chunks $\delta t = \frac{t}{n}$ for $n$ chunks and consider what happens as $\delta t$ gets smaller and smaller
   - Let $r(t)$ be the interest rate valid in the interval $(t, t + \delta t)$
   - Our money grows to: $P \Pi_{i=0}^{n-1} e^{r(i \cdot \frac{t}{n}) \cdot \frac{t}{n}} = Pe^{\sum_{i=0}^{n-1} r(i \cdot \frac{t}{n}) \cdot \frac{t}{n}}$
   - As $n \to \infty$ this becomese $Pe^{\int_0^T r(t)dt}$ 
   - This is also written as $Pe^{\bar r(T) \cdot T}$ where $\bar r(T) = \frac 1 T \int_0^T r(t)dt$
-  - So $r(t)$ is the instantaneous rate, $\bar r(T)$ then is the yield curve (which can be interpreted as the average rate for a deposit to time $t$)
+  - So $r(t)$ is the instantaneous rate and $\bar r(T)$ then is the yield curve (which can be interpreted as the average rate for a deposit to time $t$)
 
 
 ### Inflation
