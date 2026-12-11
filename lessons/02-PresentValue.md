@@ -25,8 +25,8 @@
 
 
 
-> [!IMPORTANT] Theorem 
-> Given cash flows $C_0 < 0$ and $C_1, \dots, C_n > 0$ at times $t_0 = 0, t_1, \dots, t_n$ then there exists a unique IRR solution to the equation $C_0 + \frac{C_1}{(1+r)^{t_1}} + \cdots + \frac{C_n}{(1+r)^{t_n}} = 0$
+> [!IMPORTANT]  
+> Theorem: Given cash flows $C_0 < 0$ and $C_1, \dots, C_n > 0$ at times $t_0 = 0, t_1, \dots, t_n$ then there exists a unique IRR solution to the equation $C_0 + \frac{C_1}{(1+r)^{t_1}} + \cdots + \frac{C_n}{(1+r)^{t_n}} = 0$
 
 ## My example
 
