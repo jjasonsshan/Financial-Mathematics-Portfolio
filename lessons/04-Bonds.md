@@ -42,6 +42,31 @@
 
 
 
+### Spot Rate
+- The **spot rate** of a particular maturity $S_T$ can be found via: $1 + rT = (1+S_T)^T$ where $r$ is the annualized return (simple rate, without compounding, whereas spot rate takes into accounting)
+
+
+
+### Forward Rate Agreements
+- Motivation: Can a bank offer a client some fixed interest rate between two times in the future without taking on any risk?
+  - If a bank promises to pay out based on the current interest rate, and then rates go down, then it loses money
+  - We don't want to be in a **naked position** (taking risk)
+
+
+> [!IMPORTANT]
+> **Theorem**: A bank can offer an annualized fair rate for time $t_1$ to $t_2$ for a FRA, denoted $f_{t_1,t_2}$, without taking on risk, where $f_{t_1,t_2} = (\frac{D(t_1)}{D(t_2)} - 1) \frac 1 {t_2 - t_1}$ or equivalently, in terms of the spot rates: $f_{t_1,t_2} = \frac 1 {t_2 - t_1} (\frac{(1+S_{t_2})^{t_2}}{(1+S_{t_1})^{t_1}} - 1)$
+
+- The hedging strategy:
+  - At $t = 0$: 
+    - Get a loan for $P D(t_1)$ and place in a deposit to time $t_2$
+  - At $t = t_1$:
+    - Customer gives $P$ in cash, which is the amount the debt has grown to; pay back the debt using this
+    - Deposit is still accruing interest
+  - At $t = t_2$:
+    - Deposit has grown to $P \cdot D(t_1) \cdot \frac 1 {D(t_2)}$ where $1 + f = D(t_1) \cdot \frac 1 {D(t_2)}$ (here $f$ is not yet annualized)
+- To quote an annualized rate $f_{t_1,t_2}$ we divide by $t_2 - t_1$ 
+
+
 ## My example
 
 A situation you made up (your own numbers, not the ones in the lecture
