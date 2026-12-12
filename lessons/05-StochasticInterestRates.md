@@ -28,6 +28,7 @@
   - ... $R(i,i+1)$ have the same $\mu$ and $\sigma$ for any given $i$ (for simplicity)
 - Then we can calculate the proability of our investment growing more or less than some amount through linearity
 
+
 ## My example
 
 A situation you made up (your own numbers, not the ones in the lecture

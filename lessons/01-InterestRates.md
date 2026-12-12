@@ -62,7 +62,6 @@ $$
   - Sometimes approximated as $r_\text{real} \approx r-i$
 
 
-
 ## My example
 
 A situation you made up (your own numbers, not the ones in the lecture

@@ -32,6 +32,7 @@
 - A **call** is an option to buy an underlyer, while a **put** is an option to sell
 - A **European/vanilla option** is one that can only be exercised at expiration, while an **American option** can be exercised any time up to and including the expiration
 
+
 ### Options Payoffs
 - Let us denote $(x)^+$ to mean $\max(0,x)$
 - Hockey-stick shape payoffs:
@@ -50,8 +51,9 @@
   - $C - P$ yields a linear payoff $S-K$ similar to a forward's payoff, except shifted
   - $C-P$ value on expiration $= S-K = (S-F_T) + (F_T - K)$
     - $S - F_T$ is the payoff of a forward (a bit confusing given that previously we also used $K$ to denote the forward rate, but here the forward rate is $F_T$)
-  - By the law of one price: $C - P$ value now = $\text{forward value now} + \text{PV of }(F_T - K)$
+  - By the law of one price: $C - P$ value now = forward value now $+ \text{PV of }(F_T - K)$
   - Since a forward's initial value is zero: $C - P = (F_T - K) D(T) = (\frac{S_0}{D(T)} - K)D(T) = S_0 - KD(T)$ 
+
 
 ## My example
 
