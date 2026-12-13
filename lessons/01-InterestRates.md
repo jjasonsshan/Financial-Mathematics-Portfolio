@@ -152,5 +152,4 @@ $$
 
 ## Spreadsheet
 
-[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
-does, which cells to change and what to look at.
+[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): Calculates the ending amount of a deposit, and you can vary the starting principal, the rate, and the time deposited for. You can also add rows to the table to vary the number of times the deposit is compounded per year, allowing you to see how the ending amount changes based on the compounding.
