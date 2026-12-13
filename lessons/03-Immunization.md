@@ -146,7 +146,7 @@ $$
 
 - (b) Approximately estimate the duration of the assets and liabilities. Is this sequence of cash-flows first-order immunised? What would happen to this company if rates unpredictably varied a bit.
 
-It must be that the duration of assets is between 1 and 2 years and that the duration of liabilities is between 3 and 4 years. Therefore this sequence is not first-order immunized, so if rates unpredictably varied a bit, then liabilities would be more effected since their duration is greater. For example, if interest rates increased, then the PV of liabilities would decrease more than the PV of assets would decrease, leading to overall NPV increasing.
+It must be that the duration of assets is between 1 and 2 years and that the duration of liabilities is between 3 and 4 years. Therefore this sequence is not first-order immunized, so if rates unpredictably varied a bit, then liabilities would be more affected since their duration is greater. For example, if interest rates increased, then the PV of liabilities would decrease more than the PV of assets would decrease, leading to overall NPV increasing.
 
 - (c) Determine the profit or loss, expressed as a present value, that the fund would make on its total assets and liabilities if the interest rate increased to 8%.
 
