@@ -111,5 +111,4 @@ No, in general it is not necessarily the case that $\mathbb E (f(X)) = f(\mathbb
 
 ## Spreadsheet
 
-[0X-Title.xlsx](../spreadsheets/0X-Title.xlsx): what it
-does, which cells to change and what to look at.
+[05-StochasticInterestRates.xlsx](../spreadsheets/05-StochasticInterestRates.xlsx): Calculates the probability that a deposit will exceed a certain amount, assuming interest rates are normally distributed, with parameters for deposit amount, length, interest rate mean and standard deviation, and cutoff amount.
