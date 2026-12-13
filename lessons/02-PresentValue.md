@@ -60,12 +60,12 @@ $$
 
 ### Exercise 2.3
 
-You buy a car with a loan of $£12,000$, to be repaid in 36 equal monthly installments, the first one in a month's time. The interest rate is 6%, compounded monthly. Calculate the monthly instalment.
+You buy a car with a loan of $£12,000$, to be repaid in 36 equal monthly installments, the first one in a month's time. The interest rate is 6%, compounded monthly. Calculate the monthly installment.
 
 $$
 \begin{aligned}
 £12,000 - \text{NPV of installments} &= 0 \\
-£12,000 - \sum_{i=1}^{36} \frac P {(1+ \frac{0.06}{12})^r} &= 0 \\
+£12,000 - \sum_{i=1}^{36} \frac P {(1+ \frac{0.06}{12})^i} &= 0 \\
 £12,000 - \frac{P \left( 1 - \left( \frac 1 {1.005} \right)^{36} \right)}{\left( 1 - \frac 1 {1.005} \right)} &= 0 \\
 P &= \frac{£12,000(0.005)} {1 - \left( \frac 1 {1.005} \right)^{36}} \\
 P &= £365.06
@@ -108,5 +108,4 @@ The POV from year 10 is exactly like the POV of (b). Therefore at year 10 we wil
 
 ## Spreadsheet
 
-[02-PresentValue.xlsx](../spreadsheets/02-PresentValue.xlsx): what it
-does, which cells to change and what to look at.
+[02-PresentValue.xlsx](../spreadsheets/02-PresentValue.xlsx): Calculates the monthly installment amounts for a loan, with editable: loan amount, first installment time, number of installments, rate, and number of times compounded per year (including continuously). 
