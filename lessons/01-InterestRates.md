@@ -10,9 +10,9 @@
 - The **return** on an investment is the percentage received relative to the original principal
   - Assume you invest $£P_0$ and later receive $£P_1$: then the return is $\frac{P_1 - P_0}{P_0}$ 
 - The **annualized return** on an investment is the return averaged over the number of years invested $t$: $\frac{\text{return}}{t} = \frac{P_1-P_0}{P_0t}$
-- Banks that have access to depositing directly with the central bank will allow others to deposit money with them, charging a **spread** or percentage fee
+- Banks that have access to depositing directly with the central bank will allow others to deposit money with them, charging a **spread** or percentage different to the central bank's to make money on deposits
   - Percentage terminology: 1 **basis point (bp)** = 0.01%
-- The Bank of England publishes the **Sterling Overnight Index Average (SONIA)** every day, an average of overnight deposit rates, which in practive is approximately the base rate
+- The Bank of England publishes the **Sterling Overnight Index Average (SONIA)** every day, akin to an average of overnight deposit rates, which in practice is approximately the base rate
 
 $$
 \begin{gathered}
@@ -35,7 +35,7 @@ $$
 ### Interest Rate Maturities
 - Interest rates are not just one single rate for overnight deposits; instead, rates can differ for deposits of different time lengths, or **maturities**
 - At any given time, there are both short term interest rates (e.g. 1 week written as 1W, 1M), and long term (e.g. 10Y)
-- In a health economy, short-end interest rates are lower than long-end interest rates: they represent a belief in economic growth in the future
+- In a health economy, it is often the case that short-end interest rates are lower than long-end interest rates: they represent a belief in economic growth in the future
 - The **yield curve** plots the different maturities on the x-axis and the rates or yields on the y-axis
 
 
@@ -57,7 +57,7 @@ $$
   - Our money grows to: $P \Pi_{i=0}^{n-1} e^{r(i \cdot \frac{t}{n}) \cdot \frac{t}{n}} = Pe^{\sum_{i=0}^{n-1} r(i \cdot \frac{t}{n}) \cdot \frac{t}{n}}$
   - As $n \to \infty$ this becomese $Pe^{\int_0^T r(t)dt}$ 
   - This is also written as $Pe^{\bar r(T) \cdot T}$ where $\bar r(T) = \frac 1 T \int_0^T r(t)dt$
-  - So $r(t)$ is the instantaneous rate and $\bar r(T)$ then is the yield curve (which can be interpreted as the average rate for a deposit to time $t$)
+  - So $r(t)$ is the instantaneous rate at time $t$ and $\bar r(T)$ then is the yield curve (which can be interpreted as the average rate for a deposit from now to time $T$)
 
 
 ### Inflation

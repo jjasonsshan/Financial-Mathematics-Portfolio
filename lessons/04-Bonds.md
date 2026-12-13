@@ -43,7 +43,7 @@
 
 
 ### Spot Rate
-- The **spot rate** of a particular maturity $S_T$ can be found via: $1 + rT = (1+S_T)^T$ where $r$ is the annualized return (simple rate, without compounding, whereas spot rate takes into accounting)
+- The **spot rate** of a particular maturity $S_T$ can be found via: $1 + rT = (1+S_T)^T$ where $r$ is the simple annualized rate; $S_T$ describes the effective rate until maturity at $T$
 
 
 

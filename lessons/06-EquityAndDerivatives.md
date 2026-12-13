@@ -5,12 +5,12 @@
 ## Summary
 
 ### Forward Contract
-- A **forward contract** is a contract to purchase $N$ shares of an underlyer at time $T$ for forward rate $K$
+- A **forward contract** is a contract to purchase $N$ shares of an underlyer at time $T$ for price $K$
   - I.e. at time $T$ the customer will receive $N$ shares and pay $£N \cdot K$
 
 
 > [!IMPORTANT]
-> **Theorem**: A bank can offer a fair forward rate $K$ without taking on risk, where $K = \frac{S_0}{D(T)}$
+> **Theorem**: A bank can offer a fair forward price $K$ without taking on risk, where $K = \frac{S_0}{D(T)}$
 
 - The hedging strategy:
   - At $t = 0$:
@@ -26,7 +26,7 @@
 
 
 ### Options
-- An **option** is a contract that gives the right, but no the obligation, to buy or sell an asset for strike price $K$ at time $T$
+- An **option** is a contract that gives the right, but not the obligation, to buy or sell an asset for strike price $K$ at time $T$
   - Unlike a forward, an option's initial value is not zero; after all, there are no downsides to holding an option, so there needs to be some premium paid to be able to own one
   - This can be intuited by the law of one price: as we will see below, the payoff of an option is nonnegative and is potentially positive, so its value must be positive
 - A **call** is an option to buy an underlyer, while a **put** is an option to sell
@@ -38,7 +38,7 @@
 - Hockey-stick shape payoffs:
   - The payoff of a call is $(S - K)^+$
     - Intuition: you get a better deal if $S > K$ meaning you have the option to buy at a lower price than market price
-  - The payoff of a short is $(K - S)^+$
+  - The payoff of a put is $(K - S)^+$
     - Intuition: you get a better deal if $K > S$ meaning you have the option to sell at a higher price than market price
 
 
@@ -50,7 +50,7 @@
 - Intuition:
   - $C - P$ yields a linear payoff $S-K$ similar to a forward's payoff, except shifted
   - $C-P$ value on expiration $= S-K = (S-F_T) + (F_T - K)$
-    - $S - F_T$ is the payoff of a forward (a bit confusing given that previously we also used $K$ to denote the forward rate, but here the forward rate is $F_T$)
+    - $S - F_T$ is the payoff of a forward (here the forward rate is $F_T$)
   - By the law of one price: $C - P$ value now = forward value now $+ \text{PV of }(F_T - K)$
   - Since a forward's initial value is zero: $C - P = (F_T - K) D(T) = (\frac{S_0}{D(T)} - K)D(T) = S_0 - KD(T)$ 
 

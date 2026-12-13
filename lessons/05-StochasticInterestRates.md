@@ -24,7 +24,7 @@
 - $R(0,1)$ is known but $R(i,i+1)$ for $i > 0$ are R.V.s
 - Under the assumptions...
   - ... $R(i,i+1)$ are normal
-  - ... $R(i,i+1)$ are independent from each other
+  - ... $R(i,i+1)$ are independent from each other (unrealistic)
   - ... $R(i,i+1)$ have the same $\mu$ and $\sigma$ for any given $i$ (for simplicity)
 - Then we can calculate the proability of our investment growing more or less than some amount through summing up the R.V.s
 
