@@ -95,5 +95,4 @@ $$
 
 ## Spreadsheet
 
-[0X-Title.xlsx](../spreadsheets/0X-Title.xlsx): what it
-does, which cells to change and what to look at.
+[06-EquityAndDerivatives.xlsx](../spreadsheets/06-EquityAndDerivatives.xlsx): Given a list/portfolio of options and the quantity, type (call or put), and strike price of each, graphs the payoff of the portfolio.

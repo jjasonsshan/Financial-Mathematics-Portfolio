@@ -11,8 +11,8 @@ module MTH6154 Financial Mathematics I.
 | 2 | Present value | [notes](lessons/02-PresentValue.md) | [xlsx](spreadsheets/02-PresentValue.xlsx) |
 | 3 | Immunisation | [notes](lessons/03-Immunization.md) | [xlsx](spreadsheets/03-Immunization.xlsx)|
 | 4 | Bonds | [notes](lessons/04-Bonds.md) | [xlsx](spreadsheets/04-Bonds.xlsx)|
-| 5 | Stochastic interest rates | [notes](lessons/05-StochasticInterestRates.md) | |
-| 6 | Equities and derivatives | [notes](lessons/06-EquityAndDerivatives.md) | |
+| 5 | Stochastic interest rates | [notes](lessons/05-StochasticInterestRates.md) | [xlsx](spreadsheets/05-StochasticInterestRates.xlsx)|
+| 6 | Equities and derivatives | [notes](lessons/06-EquityAndDerivatives.md) | [xlsx](spreadsheets/06-EquityAndDerivatives.xlsx)|
 
 ## AI use
 
