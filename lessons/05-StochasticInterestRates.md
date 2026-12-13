@@ -31,11 +31,11 @@
 
 ## My example
 
-Consider placing a $£50,000$ deposit in 3 years' time for a length of 3 months, where $R(3, 3 + \frac {3} {12}) \sim N(4\%, 0.02^2)$. What is the expected amount at the end of the deposit?
+Consider placing a $£50,000$ deposit in 3 years' time for a length of 3 months, where $R(3, 3 + \frac {3} {12}) \sim N(0.04, 0.02^2)$. What is the expected amount at the end of the deposit?
 
 $$
 \begin{aligned}
-\mathbb E \left[ £50,000e^{R \left(3, 3+ \frac{3}{12} \right) \cdot \frac{3}{12}} \right] &= £50,000 \cdot \mathbb E \left[ e^Y \right] \text{ where } Y \sim N \left( \frac{3}{12} \cdot 4\%, \left( \frac{3}{12} \right)^2 \cdot 0.02^2 \right) \\
+\mathbb E \left[ £50,000e^{R \left(3, 3+ \frac{3}{12} \right) \cdot \frac{3}{12}} \right] &= £50,000 \cdot \mathbb E \left[ e^Y \right] \text{ where } Y \sim N \left( \frac{3}{12} \cdot 0.04, \left( \frac{3}{12} \right)^2 \cdot 0.02^2 \right) \\
 &= £50,000\cdot \mathbb E \left[ e^Y \right] \text{ where } Y \sim N (0.01, 0.005^2) \\
 &= £50,000e^{0.01 + \frac{0.05^2}{2}} \\
 &= £50,000(1.0100628) \\
@@ -52,8 +52,8 @@ The interest rate applicable in one year’s time for a one year deposit is mode
 $$
 R =
 \begin{cases}
-3\% & \text{ with probability } 0.3 \\
-3.5\% & \text{ with probability } 0.7
+0.03 & \text{ with probability } 0.3 \\
+0.035 & \text{ with probability } 0.7
 \end{cases}
 $$
 - (a) $R$ is the continuously compounded rate, so that cash grows by a factor of $\exp(R)$.
