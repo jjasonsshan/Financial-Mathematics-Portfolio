@@ -36,7 +36,7 @@
 - Let $F =$ face value, $C =$ coupon payments (incl. on last date), and $R =$ redemption rate
   - So the final payout is the last $C$ plus $F \cdot R$ 
 - Coupons have a period that specify the time of payouts
-- Coupons are usually expressed as a percentage of $F$ and given as total perannum, so $C = \frac{c\%}{\text{num payouts per year}} \cdot F$
+- Coupons are usually expressed as a percentage of $F$ and given as total per annum, so $C = \frac{c\%}{\text{num payouts per year}} \cdot F$
 - We can similarly use a proof by no arbitrage to show that the value of a bond with coupons is the NPV of its cash flows
 - The IRR of a bond is called its **bond yield** i.e. the rate $r$ such that $-P + \sum_{i=1}^n \frac C {(1+r)^{t_i}} + \frac{F \cdot R}{(1+r)^T} = 0$
 
@@ -54,7 +54,7 @@
 
 
 > [!IMPORTANT]
-> **Theorem**: A bank can offer an annualized fair rate for time $t_1$ to $t_2$ for a FRA, denoted $f_{t_1,t_2}$, without taking on risk, where $f_{t_1,t_2} = (\frac{D(t_1)}{D(t_2)} - 1) \frac 1 {t_2 - t_1}$ or equivalently, in terms of the spot rates: $f_{t_1,t_2} = \frac 1 {t_2 - t_1} (\frac{(1+S_{t_2})^{t_2}}{(1+S_{t_1})^{t_1}} - 1)$
+> **Theorem**: A bank can offer an annualized fair rate for time $t_1$ to $t_2$ for a FRA, denoted $f_{t_1,t_2}$, without taking on risk, where $f_{t_1,t_2} = \left( \frac{D(t_1)}{D(t_2)} - 1 \right) \frac 1 {t_2 - t_1}$ or equivalently, in terms of the spot rates: $f_{t_1,t_2} = \frac 1 {t_2 - t_1} \left( \frac{(1+S_{t_2})^{t_2}}{(1+S_{t_1})^{t_1}} - 1 \right)$
 
 - The hedging strategy:
   - At $t = 0$: 
@@ -105,5 +105,4 @@ $$
 
 ## Spreadsheet
 
-[0X-Title.xlsx](../spreadsheets/0X-Title.xlsx): what it
-does, which cells to change and what to look at.
+[04-Bonds.xlsx](../spreadsheets/04-Bonds.xlsx): Bond pricer with adjustable face value, coupon rate, number of coupons per year, redemption rate, time until expiration, and bond yield.
