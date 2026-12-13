@@ -15,8 +15,10 @@
 - The Bank of England publishes the **Sterling Overnight Index Average (SONIA)** every day, an average of overnight deposit rates, which in practive is approximately the base rate
 
 $$
+\begin{gathered}
 \text{Let $r$ be the nominal annual interest rate and $n$ be the number of times compounded per year, then...} \\
 P_t = P_0 \left( 1 + \frac{r}{n} \right)^{nt} \text{ for $t$ years}
+\end{gathered}
 $$
 
 
@@ -42,8 +44,10 @@ $$
 
 
 $$
+\begin{gathered}
 \text{Let $n$ be the number of times compounded across the whole time period, what happens as $n$ approaches infinity?} \\
 P_t = \lim_{n \to \infty} P_0 \left( 1 + \frac{t}{n} \cdot r \right)^n = P_0 e^{rt}
+\end{gathered}
 $$
 
 - Note that the above formula is equivalent to the formula from the [Introduction](#Introduction) except we defined $n$ to be the number of times compounded across the whole time period, not just in one year, so $n_{\text{new}} = n_{\text{old}} \cdot t$
@@ -75,33 +79,33 @@ Consider the following scenarios; which deposit will have the most amount of cas
 Cash for (a):
 
 $$
-\begin{align}
+\begin{aligned}
 P &= P_0(1 + \frac r 4)^{4t} \\
 &= £500\left(1 + \frac {0.032} 4 \right)^{4 \cdot 2} \\
 &= £500(1.008)^{8} \\
 &= £532.91
-\end{align}
+\end{aligned}
 $$
 
 Cash for (b):
 
 $$
-\begin{align}
+\begin{aligned}
 P &= P_0(1+r)^t \\
 &= £510(1+0.025)^2 \\
 &= £510(1.025)^2 \\
 &= £535.82
-\end{align}
+\end{aligned}
 $$
 
 Cash for (c):
 
 $$
-\begin{align}
-P &= P_0 e^{rt}
-&= £504e^{0.03 \cdot 2}
+\begin{aligned}
+P &= P_0 e^{rt} \\
+&= £504e^{0.03 \cdot 2} \\
 &= £535.17
-\end{align}
+\end{aligned}
 $$
 
 So it seems like (b) will have the greatest amount of cash at $£535.82$
@@ -113,20 +117,20 @@ So it seems like (b) will have the greatest amount of cash at $£535.82$
 Assume the inflation rate is 2%. For what values of the interest rate is the approximation $r_\text{real} \approx r - i$ good to the second digit in percentage terms? I.e. $|r_\text{real} - (r - i)| < 0.01% = 0.0001$.
 
 $$
-\begin{align}
+\begin{alignedat}{2}
 \left| \frac{r-i}{1+i} - (r - i) \right| &< 0.0001 \\
 \left| \frac{r-0.02}{1+0.02} - r + 0.02 \right| &< 0.0001 \\
 \left| \frac{r-0.02-1.02r+0.0204}{1.02} \right| &< 0.0001 \\
 \left| -0.02r + 0.0004 \right| &< 0.000102
-\end{align}
+\end{alignedat}
 $$
 $$
-\begin{align}
+\begin{aligned}
 -0.000102 &< -0.02r + 0.0004 &&< 0.000102 \\
 -0.000502 &< -0.02r &&< -0.000298 \\
 0.0251 &> r &&> 0.0149 \\
 \implies & r \in (0.0149, 0.0251)
-\end{align}
+\end{aligned}
 $$
 
 ### Exercise 1.10
@@ -136,14 +140,14 @@ Derive a formula that expresses a nominal interest rate $r_n$ that is compounded
 Recall effective rate formula: $r_\text{eff} = \left( 1 + \frac r n \right)^n - 1$
 
 $$
-\begin{align}
+\begin{aligned}
 r_{\text{eff,}n} &= r_{\text{eff,}m} \\
 \left( 1 + \frac {r_n} n \right)^n - 1 &= \left( 1 + \frac {r_m} m \right)^m - 1 \\
 \left( 1 + \frac {r_n} n \right)^n &= \left( 1 + \frac {r_m} m \right)^m \\
 1 + \frac {r_n} n &= \left( 1 + \frac {r_m} m \right)^{\frac m n} \\
 \frac {r_n} n &= \left( 1 + \frac {r_m} m \right)^{\frac m n} -1 \\
 r_n &= n \cdot \left[ \left( 1 + \frac {r_m} m \right)^{\frac m n} - 1 \right]
-\end{align}
+\end{aligned}
 $$
 
 ## Spreadsheet
