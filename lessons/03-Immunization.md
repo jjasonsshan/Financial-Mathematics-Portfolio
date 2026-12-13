@@ -79,7 +79,7 @@ $$
 
 $$
 \begin{aligned}
-\nu = \tau &= \frac{-£2,000e^{-2(0.04)} - £1,500e^{-3(0.04)}}{£1,366.58} \\
+\nu = \tau &= - \frac{-£2,000e^{-2(0.04)} - £1,500e^{-3(0.04)}}{£1,366.58} \\
 &= 2.3245 \text{ years}
 \end{aligned}
 $$
@@ -112,7 +112,7 @@ $$
 
 $$
 \begin{aligned}
-\nu = \tau &= \frac{-£4,500e^{-3(0.04)} - £6,000e^{-4(0.04)}}{£2,608.60} \\
+\nu = \tau &= - \frac{-£4,500e^{-3(0.04)} - £6,000e^{-4(0.04)}}{£2,608.60} \\
 &= 3.40 \text{ years}
 \end{aligned}
 $$
@@ -159,5 +159,4 @@ $$
 
 ## Spreadsheet
 
-[0X-Title.xlsx](../spreadsheets/0X-Title.xlsx): what it
-does, which cells to change and what to look at.
+[03-Immunization.xlsx](../spreadsheets/03-Immunization.xlsx): Calculates NPV, duration, and convexity, for two flows of cash streams: one for assets and one for liabilities. Can edit the continuously compounded rate and the cash flow streams.
