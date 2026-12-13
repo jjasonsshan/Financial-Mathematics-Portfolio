@@ -16,7 +16,7 @@
 
 $$
 \text{Let $r$ be the nominal annual interest rate and $n$ be the number of times compounded per year, then...} \\
-P_t = P_0 (1 + \frac{r}{n})^{nt} \text{ for $t$ years}
+P_t = P_0 \left( 1 + \frac{r}{n} \right)^{nt} \text{ for $t$ years}
 $$
 
 
@@ -26,6 +26,8 @@ $$
   - ...after one day, your deposit of $P_0$ grows to $P_1 = P_0 (1 + \frac{\text{SONIA}}{365})$ (note the division by 365 because SONIA is a nominal annual interest rate) 
   - ...after two days, your deposit of $P_0$ grows to $P_1 (1 + \frac{\text{SONIA}}{365}) = P_0 (1 + \frac{\text{SONIA}}{365})^2$
 - In reality, the SONIA is not fixed, and deposits for different days will have different amounts of supply and demand
+- The **effective interest rate** is the overall rate of growth of a deposit in one year, accounting for compounding: $r_\text{eff} = (1 + \frac r n)^n - 1$ for compounding $n$ times per year
+  - Notice that as $n \to \infty$ then we get the effective rate for continuous compounding: $r_\text{eff} = e^r - 1$
 
 
 ### Interest Rate Maturities
@@ -41,7 +43,7 @@ $$
 
 $$
 \text{Let $n$ be the number of times compounded across the whole time period, what happens as $n$ approaches infinity?} \\
-P_t = \lim_{n \to \infty} P_0(1 + \frac{t}{n} \cdot r)^n = P_0 e^{rt}
+P_t = \lim_{n \to \infty} P_0 \left( 1 + \frac{t}{n} \cdot r \right)^n = P_0 e^{rt}
 $$
 
 - Note that the above formula is equivalent to the formula from the [Introduction](#Introduction) except we defined $n$ to be the number of times compounded across the whole time period, not just in one year, so $n_{\text{new}} = n_{\text{old}} \cdot t$
@@ -64,14 +66,85 @@ $$
 
 ## My example
 
-A situation you made up (your own numbers, not the ones in the lecture
-notes), worked step by step.
+Consider the following scenarios; which deposit will have the most amount of cash at the end of 2 years?
+- (a) $£500$ initial deposit, compounding quarterly at a nominal annual rate of 3.2%
+- (b) $£510$ initial deposit, compounding yearly at a rate of 2.5%
+- (c) $£504$ initial deposit, compounding continuously at a rate of 3%
+
+
+Cash for (a):
+
+$$
+\begin{align}
+P &= P_0(1 + \frac r 4)^{4t} \\
+&= £500\left(1 + \frac {0.032} 4 \right)^{4 \cdot 2} \\
+&= £500(1.008)^{8} \\
+&= £532.91
+\end{align}
+$$
+
+Cash for (b):
+
+$$
+\begin{align}
+P &= P_0(1+r)^t \\
+&= £510(1+0.025)^2 \\
+&= £510(1.025)^2 \\
+&= £535.82
+\end{align}
+$$
+
+Cash for (c):
+
+$$
+\begin{align}
+P &= P_0 e^{rt}
+&= £504e^{0.03 \cdot 2}
+&= £535.17
+\end{align}
+$$
+
+So it seems like (b) will have the greatest amount of cash at $£535.82$
 
 ## Solved exercises
 
-### Exercise 1.x (from Exercise Sheet 1)
+### Exercise 1.2
 
-Question, then your solution.
+Assume the inflation rate is 2%. For what values of the interest rate is the approximation $r_\text{real} \approx r - i$ good to the second digit in percentage terms? I.e. $|r_\text{real} - (r - i)| < 0.01% = 0.0001$.
+
+$$
+\begin{align}
+\left| \frac{r-i}{1+i} - (r - i) \right| &< 0.0001 \\
+\left| \frac{r-0.02}{1+0.02} - r + 0.02 \right| &< 0.0001 \\
+\left| \frac{r-0.02-1.02r+0.0204}{1.02} \right| &< 0.0001 \\
+\left| -0.02r + 0.0004 \right| &< 0.000102
+\end{align}
+$$
+$$
+\begin{align}
+-0.000102 &< -0.02r + 0.0004 &&< 0.000102 \\
+-0.000502 &< -0.02r &&< -0.000298 \\
+0.0251 &> r &&> 0.0149 \\
+\implies & r \in (0.0149, 0.0251)
+\end{align}
+$$
+
+### Exercise 1.10
+
+Derive a formula that expresses a nominal interest rate $r_n$ that is compounded $n$ times a year in terms of a nominal interest rate $r_m$ that is compounded $m$ times a year, assuming that both give rise to the same effective interest rate.
+
+Recall effective rate formula: $r_\text{eff} = \left( 1 + \frac r n \right)^n - 1$
+
+$$
+\begin{align}
+r_{\text{eff,}n} &= r_{\text{eff,}m} \\
+\left( 1 + \frac {r_n} n \right)^n - 1 &= \left( 1 + \frac {r_m} m \right)^m - 1 \\
+\left( 1 + \frac {r_n} n \right)^n &= \left( 1 + \frac {r_m} m \right)^m \\
+1 + \frac {r_n} n &= \left( 1 + \frac {r_m} m \right)^{\frac m n} \\
+\frac {r_n} n &= \left( 1 + \frac {r_m} m \right)^{\frac m n} -1 \\
+r_n &= n \cdot \left[ \left( 1 + \frac {r_m} m \right)^{\frac m n} - 1 \right]
+\end{align}
+$$
 
 ## Spreadsheet
 
