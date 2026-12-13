@@ -11,7 +11,7 @@
   - Assume you invest $£P_0$ and later receive $£P_1$: then the return is $\frac{P_1 - P_0}{P_0}$ 
 - The **annualized return** on an investment is the return averaged over the number of years invested $t$: $\frac{\text{return}}{t} = \frac{P_1-P_0}{P_0t}$
 - Banks that have access to depositing directly with the central bank will allow others to deposit money with them, charging a **spread** or percentage fee
-  - Percentage terminology: 1 bp = 0.01%
+  - Percentage terminology: 1 **basis point (bp)** = 0.01%
 - The Bank of England publishes the **Sterling Overnight Index Average (SONIA)** every day, an average of overnight deposit rates, which in practive is approximately the base rate
 
 $$
