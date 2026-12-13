@@ -60,7 +60,7 @@ $$
 
 ### Exercise 2.3
 
-You buy a car with a loan of $£12,000$, to be repaid in 36 equal monthly installments, the first one in a month’s time. The interest rate is 6%, compounded monthly. Calculate the monthly instalment.
+You buy a car with a loan of $£12,000$, to be repaid in 36 equal monthly installments, the first one in a month's time. The interest rate is 6%, compounded monthly. Calculate the monthly instalment.
 
 $$
 \begin{aligned}
