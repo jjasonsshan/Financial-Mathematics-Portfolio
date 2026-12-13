@@ -117,12 +117,12 @@ So it seems like (b) will have the greatest amount of cash at $£535.82$
 Assume the inflation rate is 2%. For what values of the interest rate is the approximation $r_\text{real} \approx r - i$ good to the second digit in percentage terms? I.e. $|r_\text{real} - (r - i)| < 0.01% = 0.0001$.
 
 $$
-\begin{alignedat}{2}
+\begin{aligned}
 \left| \frac{r-i}{1+i} - (r - i) \right| &< 0.0001 \\
 \left| \frac{r-0.02}{1+0.02} - r + 0.02 \right| &< 0.0001 \\
 \left| \frac{r-0.02-1.02r+0.0204}{1.02} \right| &< 0.0001 \\
 \left| -0.02r + 0.0004 \right| &< 0.000102
-\end{alignedat}
+\end{aligned}
 $$
 $$
 \begin{aligned}
