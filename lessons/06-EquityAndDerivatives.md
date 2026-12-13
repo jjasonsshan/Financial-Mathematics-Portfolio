@@ -1,4 +1,4 @@
-# 1. Equity And Derivatives
+# 6. Equity And Derivatives
 
 [Back to contents](../README.md)
 
