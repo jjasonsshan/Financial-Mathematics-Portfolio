@@ -47,7 +47,7 @@ $$
 
 ### Exercise 5.1 
 
-The interest rate applicable in one year’s time for a one year deposit is modelled by the random variable $R$ (given below). You place a deposit of $£P$ in a year’s time for one year. Find how much money you will have at the end of the deposit term, and its expected value under each of the following conventions.
+The interest rate applicable in one year's time for a one year deposit is modelled by the random variable $R$ (given below). You place a deposit of $£P$ in a year's time for one year. Find how much money you will have at the end of the deposit term, and its expected value under each of the following conventions.
 
 $$
 R =
