@@ -44,14 +44,67 @@
 
 ## My example
 
-A situation you made up (your own numbers, not the ones in the lecture
-notes), worked step by step.
+Consider a cash flow sequence of $£310$ received in 4 years time. What should the continuously compounded interest rate, $r$, be such that its present value is $£299$?
+
+$$
+\begin{aligned}
+£299 &= £310e^{-r \cdot 4}\\ 
+\frac{299}{310} &= e^{-4r} \\
+\ln \frac{299}{310} &= -4r \\
+r &= -\frac 14 \ln \frac{200}{310} \\
+&= 0.009
+\end{aligned}
+$$
 
 ## Solved exercises
 
-### Exercise 1.x (from Exercise Sheet 1)
+### Exercise 2.3
 
-Question, then your solution.
+You buy a car with a loan of $£12,000$, to be repaid in 36 equal monthly installments, the first one in a month’s time. The interest rate is 6%, compounded monthly. Calculate the monthly instalment.
+
+$$
+\begin{aligned}
+£12,000 - \text{NPV of installments} &= 0 \\
+£12,000 - \sum_{i=1}^{36} \frac P {(1+ \frac{0.06}{12})^r} &= 0 \\
+£12,000 - \frac{P \left( 1 - \left( \frac 1 {1.005} \right)^{36} \right)}{\left( 1 - \frac 1 {1.005} \right)} &= 0 \\
+P &= \frac{£12,000(0.005)} {1 - \left( \frac 1 {1.005} \right)^{36}} \\
+P &= £365.06
+\end{aligned}
+$$
+
+### Exercise 2.4
+
+A perpetuity pays $£2,500$ every year. The effective annual interest rate is 4%. Calculate its present value if...
+
+- (a) ...the first payment is in one year's time,
+
+$$
+\begin{aligned}
+PV &= \sum_{i=1}^\infty \frac{£2,500}{(1+0.04)^i} \\
+&= \frac{£2,500}{1-(1+0.04)} \\
+&= £62,500
+\end{aligned}
+$$
+
+- (b) ...the first payment is today,
+
+The initial $£2,500$ is not discounted, so: $PV = £2,500 + £62,500 = £65,000$
+
+- (c) ...the first payment is in 10 years' time.
+
+Direct approach:
+
+$$
+\begin{aligned}
+PV &= \sum_{i=10}^\infty \frac{£2,500}{(1+0.04)^i} \\
+&= £2,500 \left( \frac{\left( \frac 1 {1.04} \right)^{10}}{1 - \frac 1 {1.04}} \right) \\
+&= £43,911.67
+\end{aligned}
+$$
+
+Smart approach:
+
+The POV from year 10 is exactly like the POV of (b). Therefore at year 10 we will have NPV *at that time* of $£65,000$ which in the present (year 0) is $\frac{£65,000}{1.04^{10}} = £43,911.67$.
 
 ## Spreadsheet
 

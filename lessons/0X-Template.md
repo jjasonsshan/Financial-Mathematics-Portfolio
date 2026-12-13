@@ -15,7 +15,7 @@ notes), worked step by step.
 
 ## Solved exercises
 
-### Exercise 1.x (from Exercise Sheet 1)
+### Exercise X.x
 
 Question, then your solution.
 
